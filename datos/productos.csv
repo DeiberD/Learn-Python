@@ -1,0 +1,10 @@
+id_producto,producto,categoria,precio
+101,Café,Bebidas,18000
+102,Chocolate,Bebidas,9500
+103,Aguapanela,Bebidas,6000
+201,Arequipe,Dulces,12000
+202,Bocadillo,Dulces,7500
+203,Panela,Dulces,5500
+301,Mochila,Artesanías,95000
+302,Sombrero,Artesanías,120000
+303,Hamaca,Artesanías,150000
